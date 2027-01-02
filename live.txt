@@ -1,0 +1,12 @@
+#ato-live
+seq=1798881470409
+=== Mail.txt
+[mmyag5rml]
+title=สวัสดีเหล่าผู่เล่น
+from=ทีมงาน ATO
+date=31/12
+items=f_key1%n1,f_key2%n1,f_key3%n1
+live=1
+
+=== News.txt
+sign=cTG4+ArqUmdbcqWyWypS90BdlRXJEmObTEJ/5B73ABFmOgHRlsE1qm/u3XDHGGCpYuKWCVDgoCFJZsQ4fTM+DN8oIgFFX1U/GdsMXq7lkLAEr6ofdN9Cj6Zcsuv95uR9v/6+8l/2HrPC/pepe6nMiiLAolVrH0CdWn++XTeIRsYvG6FpIrInGVDiBOa7hjpMpXkN1W1bLWkHyAWDm/zsZ6dVI8wAsj82PteUPDROiBFhjTsfLw24teNCRuzrbwdP9KVLaHsFrcGSGT2AZEBfQnoAWFg/3wSa/212dqfYP8gLtOqfibb30ddcBJZW43syLQe/4+U2pc06gyytY4/IyQ==
